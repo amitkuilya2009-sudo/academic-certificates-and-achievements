@@ -79,11 +79,9 @@ My scientific interests include:
 ---
 
 **This repository is continuously updated as I progress through my academic and scientific journey.**
-## 🌍 Connect With Me
-
-- GitHub: https://github.com/amitkuilya2009-sudo
-- LinkedIn: https://linkedin.com/in/amit-k-874872443
 - ORCID: https://orcid.org/0009-0006-5157-5949
+
+
 academic-certificates-and-achievements/
 │
 ├── README.md
