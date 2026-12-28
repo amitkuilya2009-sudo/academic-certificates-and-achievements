@@ -1,0 +1,126 @@
+{
+  "Attachments": true,
+  "XP": {
+    "xp": {
+      "docsId": "456f3c36-ae8b-46ce-b02c-62b1575bceb5",
+      "totalXp": 0,
+      "currentLevel": 1,
+      "currentLevelLow": 0,
+      "currentLevelHigh": 1799,
+      "currentLevelPointsEarned": 0,
+      "nextLevel": 2,
+      "pointsUntilNextLevel": 1800,
+      "achievementCategories": {
+        "Unknown": 0,
+        "Modules": 0,
+        "Courses": 0,
+        "Qna": 0,
+        "Challenges": 0,
+        "Events": 0,
+        "LearningPaths": 0,
+        "Plans": 0,
+        "Special": 0
+      }
+    },
+    "achievements": []
+  },
+  "NextSteps": null,
+  "Q&A": {
+    "docsId": "456f3c36-ae8b-46ce-b02c-62b1575bceb5",
+    "questions": [],
+    "answers": [],
+    "comments": []
+  },
+  "LearnCompanion": {
+    "memories": [],
+    "conversations": []
+  },
+  "Progress": null,
+  "VerifiableCredentials": {
+    "docsId": "456f3c36-ae8b-46ce-b02c-62b1575bceb5",
+    "userCredentials": []
+  },
+  "Certifications": null,
+  "Lists": null,
+  "SkillAssessment": null,
+  "Assessments": null,
+  "TechProfile": {
+    "email": "amitkuilya2009@gmail.com",
+    "locale": "en-us",
+    "country": "IN",
+    "contactPointTopicSetting": "OptInExplicit",
+    "isInstructor": false,
+    "isChallengeAdmin": false,
+    "isQnaModerator": false,
+    "source": "learn",
+    "authenticationModes": [
+      {
+        "id": "00030001AEED626B",
+        "type": "MSA",
+        "tenantId": "9188040d-6c67-4c5b-b112-36a304b66dad",
+        "upn": "amitkuilya2009@gmail.com",
+        "oid": "00000000-0000-0000-2a3e-a795c5122a47",
+        "dateAcceptedPrivacyNotice": "2026-12-12T05:49:02.5918322+00:00",
+        "dateAdded": "2026-12-12T05:49:02.5918325+00:00"
+      }
+    ],
+    "transcriptSettings": {
+      "publicLink": {
+        "showModules": true,
+        "showLegalName": true,
+        "showMCID": true,
+        "showContactEmail": true
+      },
+      "print": {
+        "showModules": true,
+        "showLegalName": true,
+        "showMCID": true,
+        "showContactEmail": true
+      }
+    },
+    "certificationSettings": {
+      "print": {
+        "showLegalName": true,
+        "showMCID": true,
+        "showContactEmail": true
+      }
+    },
+    "qnaEmailPreferences": {
+      "allEmail": true,
+      "autoFollowAsked": true,
+      "autoFollowAnswered": true,
+      "autoFollowCommented": true,
+      "autoFollowTagged": true,
+      "emailEventSettings": {
+        "newMention": "instant",
+        "newModeration": "instant",
+        "answerPosted": "instant",
+        "answerAccepted": "instant",
+        "answerRecommended": "instant",
+        "commentPosted": "instant",
+        "newPrivateMessage": "instant",
+        "questionUpdated": "off",
+        "questionPosted": "off",
+        "unansweredQuestions": "off",
+        "newFollower": "off",
+        "answerUpdated": "off"
+      }
+    },
+    "sharingId": "105F4B4F24C2468",
+    "legalName": {
+      "first": "Amit",
+      "middle": "",
+      "last": "Kuilya"
+    },
+    "userId": "456f3c36-ae8b-46ce-b02c-62b1575bceb5",
+    "userName": "AmitKuilya-5852",
+    "displayName": "Amit Kuilya",
+    "isPrivate": false,
+    "affiliations": [],
+    "followerCount": 0,
+    "followingCount": 0,
+    "answersAccepted": 0,
+    "reputationPoints": 0,
+    "createdOn": "12/12/2026 5:49:02 AM"
+  }
+}
